@@ -8,7 +8,7 @@ I'm particularly interested in the intersection of **DevOps, Backend Development
 - 🚀 Interested in infrastructure automation, containerization, CI/CD, and scalable services.
 - 🤖 Exploring AI/ML technologies and their integration into real-world applications.
 - 🔧 I enjoy taking ideas from concept to working prototypes and learning by building things.
-- 🌱 Always learning, experimenting, and improving my engineering skills.
+- 🌱 Fun fact: I'm a huge fan of street art
 
 ## 🛠️ Technologies & Tools
 
@@ -84,4 +84,8 @@ Expected graduation: 2028
 
 ---
 
-✨ *"I'm a work in progmess." - Ted Lasso*
+*"I'm a work in progmess." - Ted Lasso*
+<img width="588" height="488" alt="image" src="https://github.com/user-attachments/assets/51035989-3b02-44d7-b009-4d781a07df00" />
+
+
+
