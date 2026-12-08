@@ -84,7 +84,7 @@ Expected graduation: 2028
 
 ---
 
-*"I'm a work in progmess." - Ted Lasso*
+*"I'm a work in progmess." - Ted Lasso*  
 <img width="588" height="488" alt="image" src="https://github.com/user-attachments/assets/51035989-3b02-44d7-b009-4d781a07df00" />
 
 
