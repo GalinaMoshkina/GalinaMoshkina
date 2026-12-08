@@ -84,4 +84,4 @@ Expected graduation: 2028
 
 ---
 
-✨ *Curious by nature, engineering by practice, always learning.*
+✨ *"I'm a work in progmess." - Ted Lasso*
