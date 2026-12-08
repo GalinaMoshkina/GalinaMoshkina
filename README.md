@@ -25,18 +25,21 @@ I'm particularly interested in the intersection of **DevOps, Backend Development
 
 **Programming & Development**
 
-<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge\&logo=gnubash\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/REST_API-009688?style=for-the-badge](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)" />
-<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 **AI & Machine Learning**
 
-<img src="[https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)" />
-<img src="[https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge)" />
-<img src="[https://img.shields.io/badge/MLOps-4B8BBE?style=for-the-badge](https://img.shields.io/badge/MLOps-4B8BBE?style=for-the-badge)" />
-
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Deep_Learning-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MLOps-4B8BBE?style=for-the-badge" />
+</p>
 
 **Other tools & practices**
 
