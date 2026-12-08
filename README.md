@@ -38,16 +38,18 @@ I'm particularly interested in the intersection of **DevOps, Backend Development
 
 **Other tools & practices**
 
+- Python  
 - Docker Compose
 - CI/CD
 - VPS & Cloud Infrastructure
-- EfficientNet & ResNet18
+- EfficientNet & ResNet18  
+- sklearn  
 
 ## 💻 Experience & Projects
 
 ### Research & Development — ITMO University
 
-*DevOps Engineer | March 2026 – November 2026*
+*March 2026 - November 2026*
 
 - Developed initial MVP components, including a landing page, frontend prototype, Telegram bots, and a document-processing API.
 - Coordinated development of a dynamic monograph platform: defined technical requirements, prioritized tasks, and aligned architecture decisions with the project supervisor.
@@ -56,14 +58,14 @@ I'm particularly interested in the intersection of **DevOps, Backend Development
 
 ### Selected Projects
 
-- [**Ansible + Caddy**](https://github.com/GalinaMoshkina/lab3_ansible_caddy) — Automated web server setup using Ansible Playbooks and roles, including logging configuration and system service management.
-- **DevOps Elective** — Hands-on laboratory work with Docker, Kubernetes, and cloud infrastructure.
-- **Cloud Technologies** — Team-based laboratory projects involving Nginx, Docker, CI/CD, and application security tools.
+- [**Ansible + Caddy**](https://github.com/GalinaMoshkina/lab3_ansible_caddy) - Automated web server setup using Ansible Playbooks and roles, including logging configuration and system service management.
+- [**DevOps Elective**](https://github.com/GalinaMoshkina/DevOps_Elective) - Hands-on laboratory work with Docker, Kubernetes, and cloud infrastructure.
+- [**Cloud Technologies**](https://github.com/mariapurpur/clouds) — Team-based laboratory projects involving Nginx, Docker, CI/CD, and application security tools.
 - **Machine Learning Research** — Comparative analysis of classification head architectures using pretrained models, including EfficientNet and ResNet18, for architectural style classification.
 
 ## 🎓 Education
 
-**ITMO University** — Saint Petersburg, Russia
+**ITMO University** - Saint Petersburg, Russia
 
 Bachelor's Degree in Applied Computer Science
 *Language Models and Artificial Intelligence*
