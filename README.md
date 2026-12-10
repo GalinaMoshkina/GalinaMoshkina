@@ -66,7 +66,7 @@ I'm particularly interested in the intersection of **DevOps, Backend Development
 - [**Ansible + Caddy**](https://github.com/GalinaMoshkina/lab3_ansible_caddy) - Automated web server setup using Ansible Playbooks and roles, including logging configuration and system service management.
 - [**DevOps Elective**](https://github.com/GalinaMoshkina/DevOps_Elective) - Hands-on laboratory work with Docker, Kubernetes, and cloud infrastructure.
 - [**Cloud Technologies**](https://github.com/mariapurpur/clouds) — Team-based laboratory projects involving Nginx, Docker, CI/CD, and application security tools.
-- **Machine Learning Research** — Comparative analysis of classification head architectures using pretrained models, including EfficientNet and ResNet18, for architectural style classification.
+- [**Machine Learning Research**](https://github.com/elkulakova/architectural-styles-recognition) — Comparative analysis of classification head architectures using pretrained models, including EfficientNet and ResNet18, for architectural style classification.
 
 ## 🎓 Education
 
